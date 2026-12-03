@@ -15,6 +15,7 @@ export default defineConfig({
             "@context": path.resolve(rootDir, "src/context"),
         },
     },
+    base: '/KLWave-website/',
     server: {
         proxy: {
             "/calculatedCost": {
