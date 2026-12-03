@@ -144,4 +144,6 @@ export const router = createBrowserRouter([
         path: ROUTER.NOTFOUND.path,
         element: <NotFoundPage />,
     },
-]);
+], {
+    basename: "/KLWave-website",
+});
